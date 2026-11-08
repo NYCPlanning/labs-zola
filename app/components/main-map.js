@@ -227,6 +227,7 @@ export default class MainMap extends Component {
           zmi_id,
           spsd_id,
           ctea_id,
+          bsa_id,
         } = properties;
         if (bbl && !ceqr_num) {
           // eslint-disable-line
@@ -301,6 +302,16 @@ export default class MainMap extends Component {
           this.router.transitionTo(
             'map-feature.citywide-transit-easement-applicability',
             ctea_id,
+            {
+              queryParams: { search: false },
+            }
+          );
+        }
+
+        if (bsa_id) {
+          this.router.transitionTo(
+            'map-feature.board-of-standards-and-appeals',
+            bsa_id,
             {
               queryParams: { search: false },
             }
