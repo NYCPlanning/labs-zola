@@ -7,10 +7,12 @@ export default class ZoningDistrictRoute extends Route {
     const { search } = this.paramsFor('map-feature');
 
     try {
-      const response = await fetch(
-        `${config.zapApiHost}/projects?action-ulurpnumber[]=${id}`
-      );
+      const url = `${config.zapApiHost}/projects?action-ulurpnumber[]=${id}`;
+
+      const response = await fetch(url);
+
       const ulurp = await response.json();
+
       const zapId = ulurp.data.length === 1 ? ulurp.data[0].id : null;
 
       return {
@@ -20,6 +22,7 @@ export default class ZoningDistrictRoute extends Route {
       };
     } catch (e) {
       console.error('Could not query ULURP', e); // eslint-disable-line
+
       return {
         id,
         search,
