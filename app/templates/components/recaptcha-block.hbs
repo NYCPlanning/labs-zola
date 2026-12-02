@@ -1,5 +1,6 @@
 {{#unless this.isTestEnvironment}}
   {{g-recaptcha
+    onRender=(action "onCaptchaRendered")
     onSuccess=(action "onCaptchaResolved")
     size="invisible"
   }}
