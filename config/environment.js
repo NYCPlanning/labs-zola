@@ -349,7 +349,10 @@ module.exports = function (environment) {
     },
 
     carto: {
-      domain: `https://carto.nycplanningdigital.com`,
+      domain:
+        CARTO_USER === 'dcpadmin'
+          ? `https://dcpadmin.carto.com`
+          : `https://carto.nycplanningdigital.com`,
       username: CARTO_USER,
     },
 
