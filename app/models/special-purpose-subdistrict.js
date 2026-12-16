@@ -5,7 +5,7 @@ import CartoGeojsonFeature from './carto-geojson-feature';
 export default class SpecialPurposeSubdistrict extends CartoGeojsonFeature {
   @attr properties;
 
-  @alias('properties.spname') title;
+  @alias('properties.sdname') title;
 
-  @alias('properties.splbl') subtitle;
+  @alias('properties.sdlbl') subtitle;
 }
