@@ -36,8 +36,8 @@ Router.map(function () {// eslint-disable-line
     this.route('zoning-map-amendment', { path: '/zma/:id' });
     this.route('e-designation', { path: '/e-designation/:id' });
     this.route('zoning-map-index', { path: '/zoning-map-index/:id' });
-    this.route('zoning-for-accessibility', {
-      path: '/zoning-for-accessibility/:id',
+    this.route('citywide-transit-easement-applicability', {
+      path: '/citywide-transit-easement-applicability/:id',
     });
   });
 
