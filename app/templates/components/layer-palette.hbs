@@ -30,6 +30,8 @@
     @handleToggle={{action this.handleLayerGroupToggle}}
     @title="Zoning and Land Use" as |container|
   >
+  {{!-- template-lint-disable no-log --}}
+  {{log "layerGroups" this.layerGroups}}
     <container.layer-group-toggle
       data-test-toggle-tax-lots
       @layerGroup={{this.layerGroups.tax-lots}}
@@ -147,9 +149,9 @@
       @layerGroup={{this.layerGroups.inclusionary-housing}}
       @activeTooltip={{zoom-dependent-label this.layerGroups.inclusionary-housing this.zoomWarningLabel this.mainMap.zoom}}/>
     <container.layer-group-toggle
-      data-test-toggle-zoning-for-accessibility
-      @layerGroup={{this.layerGroups.zoning-for-accessibility}}
-      @activeTooltip={{zoom-dependent-label this.layerGroups.zoning-for-accessibility this.zoomWarningLabel this.mainMap.zoom}} />
+      data-test-toggle-citywide-transit-easement-applicability
+      @layerGroup={{this.layerGroups.citywide-transit-easement-applicability}}
+      @activeTooltip={{zoom-dependent-label this.layerGroups.citywide-transit-easement-applicability this.zoomWarningLabel this.mainMap.zoom}} />
     <container.layer-group-toggle
       data-test-toggle-cho-greater-transit-zone
       @layerGroup={{this.layerGroups.cho-greater-transit-zone}}

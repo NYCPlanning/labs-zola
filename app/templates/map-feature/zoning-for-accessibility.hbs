@@ -1,13 +1,13 @@
 <CartoDataProvider
   @modelId={{this.model.id}}
-  @modelName="zoning-for-accessibility" as |zoningForAccessibility|>
+  @modelName="citywide-transit-easement-applicability" as |citywideTransitEasementApplicability|>
 
   <Mapbox::MapFeatureRenderer
-    @model={{zoningForAccessibility}}
+    @model={{citywideTransitEasementApplicability}}
     @shouldFitBounds={{this.model.search}}
   />
 
-<LayerRecordViews::ZoningForAccessibility
-  @model={{zoningForAccessibility.properties}}
+<LayerRecordViews::citywideTransitEasementApplicability
+  @model={{citywideTransitEasementApplicability.properties}}
 />
 </CartoDataProvider>
