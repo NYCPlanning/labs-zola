@@ -5148,7 +5148,7 @@
         },
         "clickable": true,
         "highlightable": true,
-        "tooltip-template": "{{sdname}} - {{subdist}}"
+        "tooltip-template": "{{spname}} - {{subdist}}"
       }
     },
     {
