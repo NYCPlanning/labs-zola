@@ -1848,9 +1848,9 @@
     },
     {
       "type": "layer-groups",
-      "id": "zoning-for-accessibility",
+      "id": "citywide-transit-easement-applicability",
       "attributes": {
-        "id": "zoning-for-accessibility",
+        "id": "citywide-transit-easement-applicability",
         "title": "Zoning Map Index",
         "visible": false,
         "title-tooltip": "Transit-adjacent areas where applicable developments and enlargements require additional consultation with the MTA or relevant transit agencies.",
@@ -6663,7 +6663,7 @@
           "id": "zfa-line",
           "type": "line",
           "source": "supporting-zoning",
-          "source-layer": "zoning-for-accessibility",
+          "source-layer": "citywide-transit-easement-applicability",
           "paint": {
             "line-width": {
               "stops": [
@@ -6743,7 +6743,7 @@
           "id": "zfa-fill",
           "type": "fill",
           "source": "supporting-zoning",
-          "source-layer": "zoning-for-accessibility",
+          "source-layer": "citywide-transit-easement-applicability",
           "paint": {
             "fill-color": "rgba(218, 2, 200, 0.15)",
             "fill-opacity": {
