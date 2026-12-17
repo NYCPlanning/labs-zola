@@ -1,6 +1,6 @@
 import { attr } from '@ember-data/model';
 import CartoGeojsonFeature from './carto-geojson-feature';
 
-export default class ZoningForAccessibility extends CartoGeojsonFeature {
+export default class CitywideTransitEasementApplicability extends CartoGeojsonFeature {
   @attr properties;
 }

@@ -225,8 +225,8 @@ export default class MainMap extends Component {
           cartodb_id, // eslint-disable-line
           ceqr_num, // eslint-disable-line
           zmi_id,
-          zfa_id,
           spsd_id,
+          ctea_id,
         } = properties;
         if (bbl && !ceqr_num) {
           // eslint-disable-line
@@ -297,10 +297,10 @@ export default class MainMap extends Component {
           });
         }
 
-        if (zfa_id) {
+        if (ctea_id) {
           this.router.transitionTo(
-            'map-feature.zoning-for-accessibility',
-            zfa_id,
+            'map-feature.citywide-transit-easement-applicability',
+            ctea_id,
             {
               queryParams: { search: false },
             }

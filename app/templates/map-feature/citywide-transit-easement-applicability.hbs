@@ -1,0 +1,13 @@
+<CartoDataProvider
+  @modelId={{this.model.id}}
+  @modelName="citywide-transit-easement-applicability" as |citywideTransitEasementApplicability|>
+
+  <Mapbox::MapFeatureRenderer
+    @model={{citywideTransitEasementApplicability}}
+    @shouldFitBounds={{this.model.search}}
+  />
+
+<LayerRecordViews::CitywideTransitEasementApplicability
+  @model={{citywideTransitEasementApplicability.properties}}
+/>
+</CartoDataProvider>
