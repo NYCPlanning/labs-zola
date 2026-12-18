@@ -1,0 +1,74 @@
+<label class="header-type">
+  BOARD OF STANDARDS AND APPEALS
+</label>
+
+<h1 class="header-large">
+  {{@model.address}}
+</h1>
+
+<hr class="hide-for-print">
+
+{{#each @model.cases as |case|}}
+<div class="data-grid">
+  <label class="data-label">
+    Filed
+  </label>
+  <span class="datum">
+    {{case.filed}}
+  </span>
+</div>
+
+<div class="data-grid">
+  <label class="data-label">
+    Calendar Number
+  </label>
+  <span class="datum">
+    {{case.calendar_number}}
+  </span>
+</div>
+
+<div class="data-grid">
+  <label class="data-label">
+    Project Description
+  </label>
+  <span class="datum">
+    {{case.project_description}}
+  </span>
+</div>
+
+<div class="data-grid">
+  <label class="data-label">
+    Status
+  </label>
+  <span class="datum">
+    {{case.status}}
+  </span>
+</div>
+
+<div class="data-grid">
+  <label class="data-label">
+    Decision Date
+  </label>
+  <span class="datum">
+    {{case.decision_date}}
+  </span>
+</div>
+
+<div class="data-grid">
+  <label class="data-label">
+    Decision URL
+  </label>
+  <span class="datum">
+    {{#if case.decision_url}}
+    <a href={{case.decision_url}} target="_blank" rel="noopener noreferrer">
+      View Decision
+      {{!-- {{case.decision_url}} --}}
+    </a>
+    {{/if}}
+  </span>
+</div>
+
+<br>
+<hr class="hide-for-print">
+<br>
+{{/each}}
