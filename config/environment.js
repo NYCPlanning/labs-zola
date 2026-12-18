@@ -21,9 +21,9 @@ module.exports = function (environment) {
     namespace: 'v1',
     zapApiHost: 'https://zap-api-production.herokuapp.com',
 
-    gReCaptcha: {
-      jsUrl: 'https://www.google.com/recaptcha/api.js?render=explicit',
-      siteKey: '6LeOMr0ZAAAAAD2O8q7y7JjJKiN-zkBGZIIjp1mL',
+    'ember-g-recaptcha': {
+      jsUrl: 'https://www.google.com/recaptcha/api.js',
+      sitekey: '6LeOMr0ZAAAAAD2O8q7y7JjJKiN-zkBGZIIjp1mL',
     },
 
     fastboot: {
