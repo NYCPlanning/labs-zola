@@ -6,8 +6,8 @@ const SQL = function (id) {
       cartodb_id as id,
       cartodb_id,
       the_geom,
-      spname,
-      splbl,
+      sdname AS spsdname,
+      sdlbl AS spsdlbl,
       subdist
     FROM dcp_special_purpose_subdistricts
     WHERE cartodb_id='${id}'`;
