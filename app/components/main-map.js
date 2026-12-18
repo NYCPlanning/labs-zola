@@ -1,3 +1,4 @@
+/* eslint-disable ember/require-tagless-components */
 import Component from '@ember/component';
 import mapboxgl from 'mapbox-gl';
 
@@ -218,13 +219,14 @@ export default class MainMap extends Component {
           ulurpno,
           zonedist,
           sdlbl,
-          splbl,
+          spsdlbl,
           overlay,
           id,
           cartodb_id, // eslint-disable-line
           ceqr_num, // eslint-disable-line
           zmi_id,
           zfa_id,
+          spsd_id,
         } = properties;
         if (bbl && !ceqr_num) {
           // eslint-disable-line
@@ -269,10 +271,10 @@ export default class MainMap extends Component {
           );
         }
 
-        if (splbl) {
+        if (spsdlbl) {
           this.router.transitionTo(
             'map-feature.special-purpose-subdistrict',
-            cartodb_id,
+            spsd_id,
             { queryParams: { search: false } }
           );
         }
